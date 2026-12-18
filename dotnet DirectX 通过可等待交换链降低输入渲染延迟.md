@@ -1322,6 +1322,10 @@ git pull origin db627230f9d565b3b6839a978582f872bcbacfd5
 
 获取代码之后，进入 DirectX/D2D/JecekelbereLaiwharhowhelli 文件夹，即可获取到源代码
 
+补充：
+
+在 VR 领域还有 Late Latching（延迟锁存 / 晚锁存） 的概念
+
 
 我搭建了自己的博客 [https://blog.lindexi.com/](https://blog.lindexi.com/) 欢迎大家访问，里面有很多新的博客。只有在我看到博客写成熟之后才会放在csdn或博客园，但是一旦发布了就不再更新
 
